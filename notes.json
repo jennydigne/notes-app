@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "First note",
+    "body": "Testing 123",
+    "favorite": false
+  },
+  {
+    "id": 2,
+    "title": "Second note",
+    "body": "Adding another note",
+    "favorite": false
+  },
+  {
+    "id": 3,
+    "title": "Third note",
+    "body": "Testing again",
+    "favorite": false
+  },
+  {
+    "id": 4,
+    "title": "Fourth note",
+    "body": "Adding a fourth note",
+    "favorite": false
+  },
+  {
+    "id": 5,
+    "title": "Fifth note",
+    "body": "Testing again",
+    "favorite": false
+  }
+]
